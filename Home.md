@@ -1,9 +1,7 @@
 Welcome to the language-syntax-highlighting wiki!
 
-```bash
-this is a code block
-```
+\```javascript
+function test() {
+ console.log("notice the blank line before this function?");
+\`
 
-```php
-this is also a code block
-```
